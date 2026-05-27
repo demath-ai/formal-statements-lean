@@ -1,0 +1,15 @@
+name = "formal_statements"
+defaultTargets = ["DemathStatements"]
+
+[leanOptions]
+autoImplicit = false
+
+# Pinned source of the formal statements. mathlib is pulled transitively at the
+# revision formal-conjectures pins (see lake-manifest.json after `lake update`).
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "bcaee6031a085e19432540650e1039b7fd1cea36"
+
+[[lean_lib]]
+name = "DemathStatements"

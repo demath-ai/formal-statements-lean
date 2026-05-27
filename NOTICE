@@ -1,0 +1,13 @@
+DeMath pinned formal statements
+
+This repository pins and verifies formal statements authored by others:
+
+- The Erdős-problem statements are taken from the Formal Conjectures project
+  (https://github.com/google-deepmind/formal-conjectures), Copyright 2025 The
+  Formal Conjectures Authors, licensed under Apache-2.0. They are used unmodified
+  at commit bcaee6031a085e19432540650e1039b7fd1cea36.
+- The Riemann hypothesis statement is mathlib's `RiemannHypothesis`
+  (https://github.com/leanprover-community/mathlib4), licensed under Apache-2.0.
+
+DeMath did not author these statements. This repository adds only the pinning,
+the verification harness reference, and the review notes.
